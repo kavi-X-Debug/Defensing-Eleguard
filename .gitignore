@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+/node_modules
+/*/node_modules
+
+# Firebase cache and logs
+.firebase/
+firebase-debug.log
+ui-debug.log
+firebase-debug.log.*
+
+# OS metadata files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
